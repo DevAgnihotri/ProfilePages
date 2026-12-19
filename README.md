@@ -1,10 +1,13 @@
 # Student & Staff Profile Platform
 
-A Next.js + Supabase portfolio and profile directory application with:
-- **Public Student Directory** (`/`)
-- **Unlisted Staff Pages** (`/p/<slug>`, managed via `/dashboard/staff` for admins)
-- **Auto-Generated Blue & Orange Resume** (`/p/<slug>/resume`) with Print / Save-as-PDF
-- **Gemini-Powered ATS Score Checker** (`/p/<slug>/resume#ats`, unlocked with activation code `activate`)
+Built with **Next.js 16**, **Supabase**, **Tailwind CSS**, and **Framer Motion**, this platform turns raw student and staff achievements into sleek, high-impact digital portfolios and ATS-ready resumes. Every profile is backed by a clean, real-time editor where admins can drag-and-drop projects, attach multi-image galleries and demo videos, import structured JSON from external AI tools, and publish shareable `/p/<slug>` pages with zero friction.
+
+What makes it stand out is its built-in **AI Career & Resume Engine**, powered by **Gemini 3.5 Flash** and **Groq** with automatic multi-key, multi-model load balancing and a live **Break** switch. Visitors and admins can generate a crisp, multi-page A4 **Blue & Orange Resume**, audit it against any job description for an instant **ATS Score**, revamp the resume in-place for that exact role, or fine-tune every section in an independent side-by-side customizer that remembers changes locally.
+
+- **Public Student Directory (`/`) & Staff Directory (`/staff`):** Separate, clean directories with role-aware admin controls.
+- **Rich Project & Experience Deep-Dives:** Interactive **Project Details** and **Experience Details** dialogs with Markdown rendering and a pinned media slider (YouTube, Loom, MP4, and multi-image galleries).
+- **Auto-Generated Printable A4 Resume (`/p/<slug>/resume`):** Multi-page A4 pagination, **Uploaded PDF vs. Generated Resume** toggle, and a **Customize Resume** side panel saved in `localStorage`.
+- **ATS Score Audit, Revamp & Dashboard AI Assist:** Load-balanced **Gemini 3.5 Flash + Groq** routing, **CREATE-framework** JSON import, and word-limited **Gemini Assist** buttons across every dashboard section.
 
 ---
 
